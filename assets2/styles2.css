@@ -1,0 +1,41 @@
+.fightarea{
+display: flex;
+gap: 20px;
+}
+
+#country,
+#rival{
+    flex: 1;
+}
+
+.lifebar{
+height: 10px;
+border: 1px solid #444;
+border-radius: 4px;
+}
+
+.lifebar .bar{
+    height: inherit;
+    background-color: blue;
+    border-radius: 4px;
+}
+
+.log{
+    border: 1px solid #555 ;
+   height: 200px;
+   overflow-y: scroll;
+}
+#fundo{
+    background-color: #cacaca;
+}
+.attackButton{
+    background-color: rgb(255, 2, 2);
+    border-radius: 5px;
+    color: white;
+    border: 1px solid white;
+    width: 100px;
+    height: 30px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 20px;
+
+}
